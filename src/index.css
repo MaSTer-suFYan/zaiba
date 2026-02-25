@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+/* ── Custom Theme ─────────────────────────────────────────── */
+@theme {
+  --color-cream: #faf8f5;
+  --color-ivory: #f5f0ea;
+  --color-soft-blue: #b8d4e3;
+  --color-teal: #7ba7ab;
+  --color-muted-teal: #5a8f94;
+  --color-dark-teal: #2d5f65;
+  --color-slate: #3a3f47;
+  --color-light-grey: #e8e6e1;
+  --color-warm-grey: #9a9590;
+  --color-accent: #6b9fa4;
+  --color-glass: rgba(255, 255, 255, 0.12);
+  --color-glass-border: rgba(255, 255, 255, 0.2);
+
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* ── Base ─────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-slate);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  color: var(--color-dark-teal);
+}
+
+::selection {
+  background-color: var(--color-soft-blue);
+  color: var(--color-slate);
+}
+
+/* ── Scrollbar ────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-teal);
+  border-radius: 3px;
+}
+
+/* ── Drop Cap ─────────────────────────────────────────────── */
+.drop-cap::first-letter {
+  font-family: var(--font-serif);
+  float: left;
+  font-size: 4rem;
+  line-height: 0.8;
+  padding-right: 0.5rem;
+  padding-top: 0.15rem;
+  color: var(--color-dark-teal);
+  font-weight: 700;
+}
+
+/* ── Key Term Highlight ───────────────────────────────────── */
+.key-term {
+  background: linear-gradient(120deg, rgba(107, 159, 164, 0.15) 0%, rgba(184, 212, 227, 0.25) 100%);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-weight: 500;
+  color: var(--color-dark-teal);
+}
+
+/* ── Glass Card ───────────────────────────────────────────── */
+.glass-card {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(45, 95, 101, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* ── Section Divider ──────────────────────────────────────── */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-light-grey), transparent);
+  margin: 0 auto;
+  max-width: 600px;
+}
